@@ -67,5 +67,5 @@
 |  created_at |  datetime |            not null            |
 |  updated_at |  datetime |            not null            |
 
-belongs to: follower
-belongs to: followed
+* belongs to: follower
+* belongs to: followed

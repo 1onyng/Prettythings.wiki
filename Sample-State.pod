@@ -80,3 +80,4 @@
    postForm: [“Photo was not uploaded“],
  },
  session: { currentUserId: 1 }
+}

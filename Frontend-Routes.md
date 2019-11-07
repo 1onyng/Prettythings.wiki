@@ -1,5 +1,4 @@
 * Root
-
   * App
     * NavBar
     * Main
@@ -7,24 +6,18 @@
 * /
   * root page
     * PostIndex
-      * PhotoIndexItem
+      * PostIndexItem
 * /login
-
-* UserForm
+  * SessionForm
 * /signup
-
-* UserForm
+  * SessionForm
 * /users/:userId
-
-* UserProfile
-* UserPostsIndex
-* UserPostsIndexItem
+  * UserProfile
+  * UserPostsIndex
+    * UserPostsIndexItem
 * /posts/new
-
-* PostForm
+  * PostForm
 * /posts/:photoId
-
-* PostShow
+  * PostShow
 * /posts/:photoId/edit
-
-* PostEditForm
+  * PostEditForm

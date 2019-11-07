@@ -5,27 +5,26 @@
     * Main
     * Footer
 * /
+  * root page
+    * PostIndex
+      * PhotoIndexItem
+* /login
 
-root page
-PostIndex
-PhotoIndexItem
-/login
+* UserForm
+* /signup
 
-UserForm
-/signup
+* UserForm
+* /users/:userId
 
-UserForm
-/users/:userId
+* UserProfile
+* UserPostsIndex
+* UserPostsIndexItem
+* /posts/new
 
-UserProfile
-UserPostsIndex
-UserPostsIndexItem
-/posts/new
+* PostForm
+* /posts/:photoId
 
-PostForm
-/posts/:photoId
+* PostShow
+* /posts/:photoId/edit
 
-PostShow
-/posts/:photoId/edit
-
-PostEditForm
+* PostEditForm

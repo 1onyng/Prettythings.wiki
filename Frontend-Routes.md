@@ -1,9 +1,9 @@
 * Root
 
-* * App
-* * * NavBar
-* * * Main
-* * * Footer
+  * App
+    * NavBar
+    * Main
+    * Footer
 * /
 
 root page

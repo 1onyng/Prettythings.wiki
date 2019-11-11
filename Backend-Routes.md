@@ -14,11 +14,11 @@ GET / - StaticPagesController#root
 * PATCH /api/posts/:id - edit specific post
 * DELETE /api/posts/:id - delete specific post
 ## comments
-* POST /api/comments/:id - create comment
+* POST /api/comments - create comment
 * DELETE /comments/:id - remove comment
 ## likes
-* POST /api/likes/:id - like a post
+* POST /api/likes - like a post
 * DELETE /api/likes/:id - remove like
 ## follows
-* POST /api/follows/:id - follow user
+* POST /api/follows - follow user
 * DELETE /api/follows/:id - unfollow user

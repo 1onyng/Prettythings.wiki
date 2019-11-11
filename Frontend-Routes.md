@@ -19,5 +19,6 @@
   * PostForm
 * /posts/:photoId
   * PostShow
+    *add comment/textbox
 * /posts/:photoId/edit
   * PostEditForm

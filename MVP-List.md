@@ -10,9 +10,9 @@
 ## 4. Likes (2 days)
 * Logged in users can 'like' posts
 * The like count is displayed for each post
-## 5. Comments (2 days)
+## 5. Follows & Photo feed(3 days)
+* Users have photo feed from followed users
+## 6. Comments (2 days)
 * Users can comment on posts
 * Posts display comment counts and text body 
-## 6. Follows & Photo feed(3 days)
-* Users have photo feed from followed users
 ## 7. Production README (1 day)

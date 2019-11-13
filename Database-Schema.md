@@ -3,8 +3,7 @@
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
 |        id       |  integer  |   not null, primary key   |
-|     username    |   string  | not null, unique, indexed |
-|      email      |   string  | not null, unique, indexed |
+|     username    |   string  | not null, unique, indexed ||
 | password_digest |   string  |          not null         |
 |  session_token  |   string  | not null, unique, indexed |
 |    created_at   |  datetime |          not null         |
@@ -22,7 +21,6 @@
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, foreign key, indexed |
-| image_url   | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       | 
 

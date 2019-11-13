@@ -20,6 +20,7 @@
 | column name | data type |             details            |
 |:-----------:|:---------:|:------------------------------:|
 | id          | integer   | not null, primary key          |
+| title       | string    | not null, primary key          |
 | user_id     | integer   | not null, foreign key, indexed |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       | 
